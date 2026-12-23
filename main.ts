@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The elevator has a grudge against 4B.
+// The elevator has a grudge against 4B, and today it acts on it.
 const line =
   "I stopped between floors because the man in 4B presses every button, and I wanted him to sit with his choices.";
 
